@@ -1,7 +1,7 @@
 # Fly.io config for the PUBLIC DEMO app. It is a separate app with its own
 # database; it never shares anything with a production deployment.
 # Rename `app` before the first `fly launch` if the name is taken.
-app = "crm-demo"
+app = "opara-crm-demo"
 primary_region = "fra"
 
 [build]
